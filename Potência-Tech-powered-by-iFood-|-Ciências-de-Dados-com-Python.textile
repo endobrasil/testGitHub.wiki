@@ -1,0 +1,54 @@
+1 Princípios de Desenvolvimento de Software   
+   * Fundamentos de lógica de programação
+   * organizando seus estudos com roadmaps e notion
+   * versionamento de código com git e gitHub
+   * Contribuindo em um Projeto Open Source no GitHub
+      * Formas de contribuir em um projetos open source no git
+      * Desenvolvendo uma contribuição
+      * Enviando uma contribuição
+      * Dicas e materiais de apoio
+      * Entendendo o desafio
+
+2 Dominando o Python para ciência de Dados
+   * Ambiente de Desenvolvimento e Primeiros Passos com Python
+      * Introdução ao Python
+      * Configuração do ambiente de desenvolvimento
+      * Primeiro programa
+   * Conhecendo a Linguagem de Programação Python
+      * Tipos de Dados
+      * Modo interativo
+      * Variáveis e constantes
+      * Conversão de tipos
+      * Funções de entrada e saída
+   * Tipos de Operadores com Python
+      * Operadores aritméticos
+      * Operadores de comparação
+      * Operadores de atribuição
+      * Operadores Lógicos
+      * Operadores de identidade
+      * Operadores de associação
+   * Estruturas Condicionais e de Repetição em Python
+      * Indentação e blocos
+      * Estruturas condicionais
+      * Estruturas de Repetição
+   * Manipulando Strings com Python
+      * Conhecendo métodos úteis da classe string
+      * Interpolação de variáveis
+      * Fatiamento de string
+      * String múltiplas linhas
+   * Trabalhando com Listas em Python
+      * Introdução
+      * Listas: Criação e acesso aos dados
+      * Métodos da classe list
+   * Conhecendo Tuplas em Python
+   * Explorando Conjuntos em Python
+   * Aprendendo a Utilizar Dicionários em Python
+      * Dicionários: Criação e acesso aos dados
+      * Métodos da classe dict
+   * Dominando Funções Python
+      
+
+
+3 Exercite sua Lógica com desafios de código em python
+4 Modelagem de dados e projetos lógicos na pratica com sql
+5 Fundamentos de Técnicas de machine learning. . 
